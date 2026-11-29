@@ -1,0 +1,10 @@
+target/
+node_modules/
+.anchor/
+offchain/.keys/
+offchain/.env
+*.log
+.DS_Store
+seller.log
+*.mp3
+.env

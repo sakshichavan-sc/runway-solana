@@ -1,0 +1,22 @@
+[toolchain]
+anchor_version = "0.31.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+runway = "HNA9Mk7mToStntC48guzGfgSape91NYrcKDHniqU9Gk4"
+
+[programs.localnet]
+runway = "HNA9Mk7mToStntC48guzGfgSape91NYrcKDHniqU9Gk4"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx tsx --test tests/*.ts"
