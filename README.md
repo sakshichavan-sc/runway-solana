@@ -7,6 +7,7 @@
 - Program: `HNA9Mk7mToStntC48guzGfgSape91NYrcKDHniqU9Gk4`
 - Pool: `25ezSpgP6Rf4LEwVuMfgQUrEtiJrBCrn1Me5fS14Rsz5`
 - Atlas credit line: `3AbnJ7ZmAYZm2timCzQNgE7aFVLZWALz5nj57mgUEaxo`
+- Live dashboard: https://sakshichavan-sc.github.io/runway-solana/
 - Explorer: https://explorer.solana.com/address/HNA9Mk7mToStntC48guzGfgSape91NYrcKDHniqU9Gk4?cluster=devnet
 
 Full lifecycle run on devnet: agent approved, wash-trader declined, autonomous draw, theft rejected, lockbox repayment, re-score to Tier A, cheater frozen, early default blocked, default with $0 lender losses.
